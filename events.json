@@ -1,0 +1,1423 @@
+[
+    {
+        "eventID": "pokemonspotlighthour2026-12-24",
+        "name": "Delibird Spotlight Hour",
+        "eventType": "pokemon-spotlight-hour",
+        "heading": "Pokémon Spotlight Hour",
+        "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
+        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+        "start": null,
+        "end": null,
+        "extraData": {
+            "spotlight": {
+                "name": "Delibird",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
+                "bonus": [
+                    "2× Catch XP"
+                ],
+                "graphic": [
+                    "https://cdn.leekduck.com/assets/img/events/graphics/2026.12.02%20-%20December%202026%20Spotlight%20Hours.jpg"
+                ]
+            }
+        }
+    },
+    {
+        "eventID": "chingling-hatch-day-2026",
+        "name": "Chingling Hatch Day",
+        "eventType": "event",
+        "heading": "Event",
+        "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
+        "start": "2026-12-26T11:00:00.000",
+        "end": "2026-12-26T17:00:00.000",
+        "extraData": {
+            "event": {
+                "name": "Chingling ",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "2× Candy from hatching Eggs*",
+                    "1/2 Egg Hatch Distance*",
+                    "Increased chance of hatching Shiny Chingling",
+                    "Increased chance of receiving 2 km Eggs from spinning PokéStops",
+                    "1/4 Egg Hatch Distance*"
+                ],
+                "graphic": [
+                    "https://cdn.leekduck.com/assets/img/events/icons/graphic.png",
+                    "https://cdn.leekduck.com/assets/img/events/graphics/2026.12.26%20-%20Chingling%20Hatch%20Day.jpg"
+                ]
+            }
+        }
+    },
+    {
+        "eventID": "winter-holiday-2026",
+        "name": "Winter Holiday 2026",
+        "eventType": "event",
+        "heading": "Event",
+        "link": "https://leekduck.com/events/winter-holiday-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
+        "start": "2026-12-22T10:00:00.000",
+        "end": "2026-12-28T20:00:00.000",
+        "extraData": {
+            "event": {
+                "name": "Winter Attire Tangela, Winter Attire Tangrowth, Winter Attire Paldean Wooper, Winter Attire Clodsire",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
+                    "GO Pass Deluxe: 2× Stardust from opening Gifts",
+                    "1.5× XP from Raid Battles",
+                    "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs"
+                ],
+                "graphic": [
+                    "https://cdn.leekduck.com/assets/img/events/icons/graphic.png",
+                    "https://cdn.leekduck.com/assets/img/events/graphics/2026.12.21%20-%20Winter%20Holiday%202026%20-%20Page%201.jpg?v4",
+                    "https://cdn.leekduck.com/assets/img/events/graphics/2026.12.21%20-%20Winter%20Holiday%202026%20-%20Page%202.jpg?v5"
+                ]
+            }
+        }
+    },
+    {
+        "eventID": "holiday-gift-timed-research",
+        "name": "Holiday Gift Timed Research",
+        "eventType": "timed-research",
+        "heading": "Timed Research",
+        "link": "https://leekduck.com/events/holiday-gift-timed-research/",
+        "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+        "start": "2026-12-25T00:00:00.000",
+        "end": "2026-12-28T20:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "max-mondays-2026-12-28",
+        "name": "Dynamax Magikarp during Max Monday",
+        "eventType": "max-mondays",
+        "heading": "Max Mondays",
+        "link": "https://leekduck.com/events/max-mondays-2026-12-28/",
+        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+        "start": "2026-12-28T06:00:00.000",
+        "end": "2026-12-28T21:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition",
+        "name": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
+        "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+        "start": "2026-12-22T21:00:00.000Z",
+        "end": "2026-12-29T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-No CP limit.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "lugia-in-5-star-raid-battles-december-2026",
+        "name": "Lugia in 5-star Raid Battles",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
+        "start": "2026-12-23T06:00:00.000",
+        "end": "2026-12-29T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Lugia",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
+                "bonus": [],
+                "graphic": [
+                    "https://cdn.leekduck.com/assets/img/events/icons/graphic.png",
+                    "https://cdn.leekduck.com/assets/img/events/raids/2026.12.23%20-%20Lugia%20Raid%20Guide.jpg"
+                ]
+            }
+        }
+    },
+    {
+        "eventID": "mega-glalie-in-mega-raids-december-2026",
+        "name": "Mega Glalie in Mega Raids",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+        "start": "2026-12-23T06:00:00.000",
+        "end": "2026-12-29T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Mega Glalie, Glalie",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "raidhour20261230",
+        "name": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+        "eventType": "raid-hour",
+        "heading": "Raid Hour",
+        "link": "https://leekduck.com/events/raidhour20261230/",
+        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+        "start": "2026-12-30T18:00:00.000",
+        "end": "2026-12-30T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "pokemonspotlighthour2026-12-31",
+        "name": "Plusle and Minun Spotlight Hour",
+        "eventType": "pokemon-spotlight-hour",
+        "heading": "Pokémon Spotlight Hour",
+        "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
+        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+        "start": "2026-12-31T18:00:00.000",
+        "end": "2026-12-31T19:00:00.000",
+        "extraData": {
+            "spotlight": {
+                "name": "Plusle, Minun",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
+                "bonus": [
+                    "2× Catch Candy"
+                ],
+                "graphic": [
+                    "https://cdn.leekduck.com/assets/img/events/graphics/2026.12.02%20-%20December%202026%20Spotlight%20Hours.jpg"
+                ]
+            }
+        }
+    },
+    {
+        "eventID": "duolingo-timed-research-2026",
+        "name": "Pokémon GO and Duolingo Timed Research",
+        "eventType": "timed-research",
+        "heading": "Timed Research",
+        "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
+        "start": "2026-11-17T01:00:00.000Z",
+        "end": "2026-12-31T23:59:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "january-communitydayclassic2027",
+        "name": "Treecko Community Day Classic",
+        "eventType": "community-day",
+        "heading": "Community Day",
+        "link": "https://leekduck.com/events/january-communitydayclassic2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
+        "start": "2027-01-02T14:00:00.000",
+        "end": "2027-01-02T17:00:00.000",
+        "extraData": {
+            "communityday": {
+                "name": "Treecko",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
+                "bonus": [
+                    "Increased Spawns",
+                    "3x Catch XP",
+                    "3-hour Incense*",
+                    "1-hour Lures**"
+                ],
+                "graphic": [
+                    "https://cdn.leekduck.com/assets/img/events/icons/graphic.png",
+                    "https://cdn.leekduck.com/assets/img/events/cd/2026.12.14%20-%20January%20Community%20Day%20Classic%20-%20Treecko.jpg?v3"
+                ]
+            }
+        }
+    },
+    {
+        "eventID": "earn-xp-every-day",
+        "name": "Earn XP Every Day",
+        "eventType": "timed-research",
+        "heading": "Timed Research",
+        "link": "https://leekduck.com/events/earn-xp-every-day/",
+        "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+        "start": "2026-12-15T10:00:00.000",
+        "end": "2027-01-03T10:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "new-years-2027",
+        "name": "New Year's 2027",
+        "eventType": "event",
+        "heading": "Event",
+        "link": "https://leekduck.com/events/new-years-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
+        "start": "2026-12-29T10:00:00.000",
+        "end": "2027-01-04T20:00:00.000",
+        "extraData": {
+            "event": {
+                "name": "Pichu , Cleffa , Igglybuff , Togepi , Tyrogue , Smoochum , Elekid , Magby , Azurill , Wynaut , Budew , Chingling , Bonsly , Happiny , Munchlax , Riolu , Mantyke , Toxel ",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "Increased chance to encounter Shiny Abra",
+                    "Shiny Aipom",
+                    "and Shiny Popplio from Field Research and Timed Research"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "max-mondays-2027-01-04",
+        "name": "Dynamax Roggenrola during Max Monday",
+        "eventType": "max-mondays",
+        "heading": "Max Mondays",
+        "link": "https://leekduck.com/events/max-mondays-2027-01-04/",
+        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+        "start": "2027-01-04T06:00:00.000",
+        "end": "2027-01-04T21:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "go-pass-december-2026",
+        "name": "GO Pass: December",
+        "eventType": "go-pass",
+        "heading": "GO Pass",
+        "link": "https://leekduck.com/events/go-pass-december-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-01-go-pass-december-2026/go-pass-december-2026.jpg",
+        "start": "2026-12-01T10:00:00.000",
+        "end": "2027-01-05T10:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2",
+        "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
+        "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+        "start": "2026-12-29T21:00:00.000Z",
+        "end": "2027-01-05T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 2,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-No CP limit.",
+                    "-Mega-Evolved Pokémon are allowed."
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "shadow-dialga-in-shadow-raids-december-2026",
+        "name": "Shadow Dialga in Shadow Raids",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg",
+        "start": "2026-12-02T06:00:00.000",
+        "end": "2027-01-05T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Dialga",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "mega-falinks-in-mega-raids-december-2026",
+        "name": "Mega Falinks in Mega Raids",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+        "start": "2026-12-30T06:00:00.000",
+        "end": "2027-01-05T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Mega Falinks, Falinks",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026",
+        "name": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landorus-go-tour.jpg",
+        "start": "2026-12-30T06:00:00.000",
+        "end": "2027-01-05T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Tornadus (Therian), Thundurus (Therian), Landorus (Therian)",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "raidhour20270106",
+        "name": "Mega Latios Raid Hour",
+        "eventType": "raid-hour",
+        "heading": "Raid Hour",
+        "link": "https://leekduck.com/events/raidhour20270106/",
+        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+        "start": "2027-01-06T18:00:00.000",
+        "end": "2027-01-06T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "pokemonspotlighthour2027-01-07",
+        "name": "Machop Spotlight Hour",
+        "eventType": "pokemon-spotlight-hour",
+        "heading": "Pokémon Spotlight Hour",
+        "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+        "start": "2027-01-07T18:00:00.000",
+        "end": "2027-01-07T19:00:00.000",
+        "extraData": {
+            "spotlight": {
+                "name": "Machop",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+                "bonus": [
+                    "2× Transfer Candy"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "froslass-super-mega-raid-day-2027",
+        "name": "Froslass Super Mega Raid Day",
+        "eventType": "raid-day",
+        "heading": "Raid Day",
+        "link": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
+        "start": "2027-01-09T14:00:00.000",
+        "end": "2027-01-09T17:00:00.000",
+        "extraData": {
+            "raidday": {
+                "name": "Froslass",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_478_00.png",
+                "bonus": [
+                    "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST",
+                    "Receive up to six free Raid Passes from spinning Gym Photo Discs",
+                    "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
+                    "Increased chance of encountering Shiny Froslass from Super Mega Raids",
+                    "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+                    "Increased chance to get Rare Candy XL from Raid Battles",
+                    "An additional 5,000 XP from Super Mega Raids",
+                    "An additional 5,000 Stardust from Super Mega Raids"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "winter-marathon-warming-up-2027",
+        "name": "Winter Marathon: Warming Up",
+        "eventType": "event",
+        "heading": "Event",
+        "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
+        "start": "2027-01-05T10:00:00.000",
+        "end": "2027-01-11T20:00:00.000",
+        "extraData": {
+            "event": {
+                "name": "Clobbopus",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "Boosted Shiny odds for Machop and Scraggy",
+                    "2× XP for spinning PokéStops with the free GO Pass",
+                    "3× XP for spinning PokéStops with GO Pass Deluxe",
+                    "½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass",
+                    "¼ Egg Hatch Distance for Eggs incubated during the event with GO Pass Deluxe"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "max-mondays-2027-01-11",
+        "name": "Dynamax Slowpoke during Max Monday",
+        "eventType": "max-mondays",
+        "heading": "Max Mondays",
+        "link": "https://leekduck.com/events/max-mondays-2027-01-11/",
+        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+        "start": "2027-01-11T06:00:00.000",
+        "end": "2027-01-11T21:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition",
+        "name": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
+        "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+        "start": "2027-01-05T21:00:00.000Z",
+        "end": "2027-01-12T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Only Fighting-type Pokémon are eligible.",
+                    "-Flying-, Psychic-, and Ghost-type Pokémon are not eligible."
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "mega-latios-in-mega-raids-january-2027",
+        "name": "Mega Latios in Mega Raids",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+        "start": "2027-01-06T06:00:00.000",
+        "end": "2027-01-12T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Mega Latios, Latios",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.icon.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "raidhour20270113",
+        "name": "Mega Latias Raid Hour",
+        "eventType": "raid-hour",
+        "heading": "Raid Hour",
+        "link": "https://leekduck.com/events/raidhour20270113/",
+        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+        "start": "2027-01-13T18:00:00.000",
+        "end": "2027-01-13T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "pokemonspotlighthour2027-01-14",
+        "name": "Shroomish Spotlight Hour",
+        "eventType": "pokemon-spotlight-hour",
+        "heading": "Pokémon Spotlight Hour",
+        "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+        "start": "2027-01-14T18:00:00.000",
+        "end": "2027-01-14T19:00:00.000",
+        "extraData": {
+            "spotlight": {
+                "name": "Shroomish",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
+                "bonus": [
+                    "2× Catch Stardust"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "pokemon-x-adidas-2026",
+        "name": "adidas × Pokémon Timed Research",
+        "eventType": "research",
+        "heading": "Research",
+        "link": "https://leekduck.com/events/pokemon-x-adidas-2026/",
+        "image": "https://cdn.leekduck.com/assets/img/events/pokemon-x-adidas-2026.jpg",
+        "start": "2026-09-25T10:00:00.000",
+        "end": "2027-01-15T20:00:00.000",
+        "extraData": {
+            "promocodes": [
+                "ADIDASxPOKEMON"
+            ],
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "january-communityday2027",
+        "name": "Charcadet Community Day",
+        "eventType": "community-day",
+        "heading": "Community Day",
+        "link": "https://leekduck.com/events/january-communityday2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
+        "start": "2027-01-16T14:00:00.000",
+        "end": "2027-01-16T17:00:00.000",
+        "extraData": {
+            "communityday": {
+                "name": "Charcadet",
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png",
+                "bonus": [
+                    "Increased Spawns",
+                    "3x Catch Stardust",
+                    "2x Catch Candy",
+                    "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
+                    "3-hour Incense",
+                    "1-hour Lures*",
+                    "One additional Special Trade for a maximum of two for the day*",
+                    "50% less Stardust for trades*"
+                ],
+                "graphic": [
+                    "https://cdn.leekduck.com/assets/img/events/icons/graphic.png",
+                    "https://cdn.leekduck.com/assets/img/events/cd/2026.12.15%20-%20January%20Community%20Day%20-%20Charcadet.jpg?v2"
+                ]
+            }
+        }
+    },
+    {
+        "eventID": "gigantamax-inteleon-max-battle-day-makeup",
+        "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+        "eventType": "max-battles",
+        "heading": "Max Battles",
+        "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
+        "start": "2027-01-17T14:00:00.000",
+        "end": "2027-01-17T17:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "choose-your-path-daydream-destinations-2027-01-12",
+        "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
+        "eventType": "choose-your-path",
+        "heading": "Choose Your Path",
+        "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+        "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+        "start": "2027-01-12T10:00:00.000",
+        "end": "2027-01-18T20:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "max-mondays-2027-01-18",
+        "name": "Dynamax Mareanie during Max Monday",
+        "eventType": "max-mondays",
+        "heading": "Max Mondays",
+        "link": "https://leekduck.com/events/max-mondays-2027-01-18/",
+        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+        "start": "2027-01-18T06:00:00.000",
+        "end": "2027-01-18T21:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition",
+        "name": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
+        "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+        "start": "2027-01-12T21:00:00.000Z",
+        "end": "2027-01-19T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-Pokémon must be at or below 2,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Only Normal-, Grass-, Electric-, Bug-, Flying-, Poison-, Ground-, and Dark-type Pokémon are eligible."
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "mega-latias-in-mega-raids-january-2027",
+        "name": "Mega Latias in Mega Raids",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+        "start": "2027-01-13T06:00:00.000",
+        "end": "2027-01-19T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Mega Latias, Latias",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.icon.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "raidhour20270120",
+        "name": "Raikou, Entei, and Suicune Raid Hour",
+        "eventType": "raid-hour",
+        "heading": "Raid Hour",
+        "link": "https://leekduck.com/events/raidhour20270120/",
+        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+        "start": "2027-01-20T18:00:00.000",
+        "end": "2027-01-20T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "pokemonspotlighthour2027-01-21",
+        "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+        "eventType": "pokemon-spotlight-hour",
+        "heading": "Pokémon Spotlight Hour",
+        "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+        "start": "2027-01-21T18:00:00.000",
+        "end": "2027-01-21T19:00:00.000",
+        "extraData": {
+            "spotlight": {
+                "name": "Goldeen, Remoraid, Finneon",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+                "bonus": [
+                    "2× Evolution XP"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "gigantamax-toxtricity-max-battle-day-2027",
+        "name": "Gigantamax Toxtricity Max Battle Day",
+        "eventType": "max-battles",
+        "heading": "Max Battles",
+        "link": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
+        "start": "2027-01-23T14:00:00.000",
+        "end": "2027-01-23T17:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gone-fishing-2027",
+        "name": "Gone Fishing",
+        "eventType": "event",
+        "heading": "Event",
+        "link": "https://leekduck.com/events/gone-fishing-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg",
+        "start": "2027-01-19T10:00:00.000",
+        "end": "2027-01-25T20:00:00.000",
+        "extraData": {
+            "event": {
+                "name": "Wishiwashi (Solo Form), Wishiwashi (School Form)",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "Rainy Lure Modules activated during the event will last twice as long",
+                    "GO Pass Deluxe: 2× XP for winning Raid Battles",
+                    "2× XP for Nice Throws or better"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "max-mondays-2027-01-25",
+        "name": "Dynamax Trapinch during Max Monday",
+        "eventType": "max-mondays",
+        "heading": "Max Mondays",
+        "link": "https://leekduck.com/events/max-mondays-2027-01-25/",
+        "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+        "start": "2027-01-25T06:00:00.000",
+        "end": "2027-01-25T21:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_master-league-mega-edition_master-league",
+        "name": "Master League: Mega Edition and Master League | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
+        "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+        "start": "2027-01-19T21:00:00.000Z",
+        "end": "2027-01-26T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-No CP limit.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-All Pokémon are eligible."
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "mega-mawile-in-mega-raids-january-2027",
+        "name": "Mega Mawile in Mega Raids",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+        "start": "2027-01-20T06:00:00.000",
+        "end": "2027-01-26T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Mega Mawile, Mawile",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+        "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
+        "start": "2027-01-20T06:00:00.000",
+        "end": "2027-01-26T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Raikou, Entei, Suicune",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "raidhour20270127",
+        "name": "Reshiram Raid Hour",
+        "eventType": "raid-hour",
+        "heading": "Raid Hour",
+        "link": "https://leekduck.com/events/raidhour20270127/",
+        "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+        "start": "2027-01-27T18:00:00.000",
+        "end": "2027-01-27T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "pokemonspotlighthour2027-01-28",
+        "name": "Stunky Spotlight Hour",
+        "eventType": "pokemon-spotlight-hour",
+        "heading": "Pokémon Spotlight Hour",
+        "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+        "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+        "start": "2027-01-28T18:00:00.000",
+        "end": "2027-01-28T19:00:00.000",
+        "extraData": {
+            "spotlight": {
+                "name": "Stunky",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
+                "bonus": [
+                    "2× Catch XP"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "super-mega-raid-day-january-30-2027",
+        "name": "Super Mega Raid Day",
+        "eventType": "raid-day",
+        "heading": "Raid Day",
+        "link": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "start": "2027-01-30T14:00:00.000",
+        "end": "2027-01-30T17:00:00.000",
+        "extraData": {
+            "raidday": {
+                "name": "",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "choose-your-path-daydream-destinations-2027-01-26",
+        "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+        "eventType": "choose-your-path",
+        "heading": "Choose Your Path",
+        "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
+        "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+        "start": "2027-01-26T10:00:00.000",
+        "end": "2027-02-01T20:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "go-pass-january-2027",
+        "name": "GO Pass: January",
+        "eventType": "go-pass",
+        "heading": "GO Pass",
+        "link": "https://leekduck.com/events/go-pass-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
+        "start": "2027-01-05T10:00:00.000",
+        "end": "2027-02-02T10:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3",
+        "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
+        "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+        "start": "2027-01-26T21:00:00.000Z",
+        "end": "2027-02-02T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 2,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-No CP limit.",
+                    "-Mega-Evolved Pokémon are allowed."
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "shadow-palkia-in-shadow-raids-january-2027",
+        "name": "Shadow Palkia in Shadow Raids",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
+        "start": "2027-01-06T06:00:00.000",
+        "end": "2027-02-02T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Palkia",
+                "canBeShiny": false,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "mega-steelix-in-mega-raids-january-2027",
+        "name": "Mega Steelix in Mega Raids",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+        "start": "2027-01-27T06:00:00.000",
+        "end": "2027-02-02T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Mega Steelix, Steelix",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.icon.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "reshiram-in-5-star-raid-battles-january-2027",
+        "name": "Reshiram in 5-star Raid Battles",
+        "eventType": "raid-battles",
+        "heading": "Raid Battles",
+        "link": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+        "start": "2027-01-27T06:00:00.000",
+        "end": "2027-02-02T22:00:00.000",
+        "extraData": {
+            "raidhour": {
+                "name": "Reshiram",
+                "canBeShiny": true,
+                "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "february-communityday2027",
+        "name": "February Community Day",
+        "eventType": "community-day",
+        "heading": "Community Day",
+        "link": "https://leekduck.com/events/february-communityday2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+        "start": "2027-02-06T14:00:00.000",
+        "end": "2027-02-06T17:00:00.000",
+        "extraData": {
+            "communityday": {
+                "name": "",
+                "image": "",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_great-league-mega-edition_master-league",
+        "name": "Great League: Mega Edition and Master League | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
+        "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+        "start": "2027-02-02T21:00:00.000Z",
+        "end": "2027-02-09T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-All Pokémon are eligible."
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "raid-day-february-2027",
+        "name": "Raid Day",
+        "eventType": "raid-day",
+        "heading": "Raid Day",
+        "link": "https://leekduck.com/events/raid-day-february-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+        "start": "2027-02-13T14:00:00.000",
+        "end": "2027-02-13T17:00:00.000",
+        "extraData": {
+            "raidday": {
+                "name": "",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup",
+        "name": "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
+        "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+        "start": "2027-02-09T21:00:00.000Z",
+        "end": "2027-02-16T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-Pokémon must be at or below 2,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Only red- or pink-colored Pokémon are eligible.",
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.",
+                    "-Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.",
+                    "The following Pokémon will not be allowed.",
+                    "-Nidorina",
+                    "-Grimer",
+                    "-Lanturn",
+                    "-Magcargo",
+                    "-Sableye",
+                    "-Mega Sableye",
+                    "-Pachirisu",
+                    "-Drapion",
+                    "-Crustle",
+                    "-Malamar",
+                    "-Mega Malamar",
+                    "-Dragalge",
+                    "-Charjabug",
+                    "-Minior (Meteor Form)",
+                    "-Carkol",
+                    "-Coalossal"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "pokemon-go-tour-alola-kaohsiung-2027",
+        "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+        "eventType": "pokemon-go-tour",
+        "heading": "Pokémon GO Tour",
+        "link": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
+        "start": "2027-02-19T01:00:00.000Z",
+        "end": "2027-02-21T09:00:00.000Z",
+        "extraData": {
+            "generic": {
+                "hasSpawns": true,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+        "name": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+        "eventType": "pokemon-go-tour",
+        "heading": "Pokémon GO Tour",
+        "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1",
+        "start": "2027-02-19T09:00:00.000Z",
+        "end": "2027-02-21T11:00:00.000Z",
+        "extraData": {
+            "generic": {
+                "hasSpawns": true,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "pokemon-go-tour-alola-los-angeles-2027",
+        "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
+        "eventType": "pokemon-go-tour",
+        "heading": "Pokémon GO Tour",
+        "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-angeles-2027.jpg",
+        "start": "2027-02-19T17:00:00.000Z",
+        "end": "2027-02-22T01:00:00.000Z",
+        "extraData": {
+            "generic": {
+                "hasSpawns": true,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "choose-your-path-daydream-destinations-2027-02-16",
+        "name": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+        "eventType": "choose-your-path",
+        "heading": "Choose Your Path",
+        "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
+        "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+        "start": "2027-02-16T10:00:00.000",
+        "end": "2027-02-21T20:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+        "name": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+        "eventType": "pokemon-go-tour",
+        "heading": "Pokémon GO Tour",
+        "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
+        "start": "2027-02-20T02:00:00.000Z",
+        "end": "2027-02-22T04:00:00.000Z",
+        "extraData": {
+            "generic": {
+                "hasSpawns": true,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup",
+        "name": "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
+        "image": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+        "start": "2027-02-16T21:00:00.000Z",
+        "end": "2027-02-23T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-No CP limit.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Only Pokémon caught during the Daydream Destinations Season are eligible.*",
+                    "-Mythical Pokémon are not eligible.",
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.",
+                    "-Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.",
+                    "The following Pokémon will not be allowed.",
+                    "-Nidorina",
+                    "-Grimer",
+                    "-Lanturn",
+                    "-Magcargo",
+                    "-Sableye",
+                    "-Mega Sableye",
+                    "-Pachirisu",
+                    "-Drapion",
+                    "-Crustle",
+                    "-Malamar",
+                    "-Mega Malamar",
+                    "-Dragalge",
+                    "-Charjabug",
+                    "-Minior (Meteor Form)",
+                    "-Carkol",
+                    "-Coalossal"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "pokemon-go-tour-alola-global-2027",
+        "name": "Pokémon GO Tour: Alola - Global 2027",
+        "eventType": "pokemon-go-tour",
+        "heading": "Pokémon GO Tour",
+        "link": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
+        "start": "2027-02-27T10:00:00.000",
+        "end": "2027-02-28T18:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": true,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "eventID": "season-25-daydream-destinations",
+        "name": "Daydream Destinations",
+        "eventType": "season",
+        "heading": "Season",
+        "link": "https://leekduck.com/events/season-25-daydream-destinations/",
+        "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-01-season-25-daydream-destinations/season-25-daydream-destinations.jpg",
+        "start": "2026-12-01T10:00:00.000",
+        "end": "2027-03-01T10:00:00.000",
+        "extraData": {
+            "event": {
+                "name": "Alolan Sandshrew, Slowpoke, Corphish",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "Increased XP from going up a Friendship level",
+                    "2× Friendship bonus damage in raids",
+                    "Increased limits on opening Gifts, receiving Gifts from PokéStop and Gym Photo Discs, and storing Gifts",
+                    "2× Daily Adventure Incense duration",
+                    "Increased XP and Stardust from hatching Eggs"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition",
+        "name": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+        "eventType": "go-battle-league",
+        "heading": "GO Battle League",
+        "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
+        "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+        "start": "2027-02-23T21:00:00.000Z",
+        "end": "2027-03-02T21:00:00.000Z",
+        "extraData": {
+            "gobattleleague": {
+                "name": "",
+                "image": "",
+                "bonus": [
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 2,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-No CP limit.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Pokémon must be at or below 1,500 CP to enter.",
+                    "-Mega-Evolved Pokémon are allowed.",
+                    "-Only Pokémon caught during the Daydream Destinations Season are eligible.*",
+                    "-Mythical Pokémon are not eligible."
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "minior-showers-eta-aquariids-2027",
+        "name": "Minior Showers: Eta Aquariids 2027",
+        "eventType": "event",
+        "heading": "Event",
+        "link": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+        "start": "2027-05-03T17:00:00.000",
+        "end": "2027-05-08T23:59:00.000",
+        "extraData": {
+            "event": {
+                "name": "Minior (Red Core), Minior (Orange Core), Minior (Yellow Core), Minior (Green Core), Minior (Blue Core), Minior (Indigo Core), Minior (Violet Core)",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "Increased Stardust for catching Minior",
+                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "minior-showers-southern-delta-aquariids-2027",
+        "name": "Minior Showers: Southern Delta Aquariids 2027",
+        "eventType": "event",
+        "heading": "Event",
+        "link": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+        "start": "2027-07-28T17:00:00.000",
+        "end": "2027-08-02T23:59:00.000",
+        "extraData": {
+            "event": {
+                "name": "Minior (Red Core), Minior (Orange Core), Minior (Yellow Core), Minior (Green Core), Minior (Blue Core), Minior (Indigo Core), Minior (Violet Core)",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "Increased Stardust for catching Minior",
+                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+                ],
+                "graphic": []
+            }
+        }
+    },
+    {
+        "eventID": "minior-showers-perseids-2027",
+        "name": "Minior Showers: Perseids 2027",
+        "eventType": "event",
+        "heading": "Event",
+        "link": "https://leekduck.com/events/minior-showers-perseids-2027/",
+        "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+        "start": "2027-08-10T17:00:00.000",
+        "end": "2027-08-15T23:59:00.000",
+        "extraData": {
+            "event": {
+                "name": "Minior (Red Core), Minior (Orange Core), Minior (Yellow Core), Minior (Green Core), Minior (Blue Core), Minior (Indigo Core), Minior (Violet Core)",
+                "canBeShiny": false,
+                "image": "",
+                "bonus": [
+                    "Increased Stardust for catching Minior",
+                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+                ],
+                "graphic": []
+            }
+        }
+    }
+]
